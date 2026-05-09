@@ -1,0 +1,122 @@
+[
+  {
+    "categoria": "Gobernación",
+    "source": "gob",
+    "tipo": "Boletín Oficial",
+    "titulo": "Gobernación aprobó presupuesto de $1.2 billones para infraestructura 2026",
+    "extracto": "La Asamblea aprobó por unanimidad un presupuesto histórico para 23 municipios del Atlántico.",
+    "imagen": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&h=500&fit=crop",
+    "autor": "Redacción NOTI+",
+    "fecha": "26 Abr 2026",
+    "texto": "<p>En sesión extraordinaria la Asamblea aprobó $1.2 billones para infraestructura vial, educativa y de salud en 23 municipios del Atlántico.</p><p>El secretario de Hacienda explicó que los recursos se distribuyen en tres ejes: infraestructura vial (42%), dotación educativa y de salud (35%), y programas sociales (23%).</p>",
+    "fuente": "Gobernación del Atlántico - Secretaría de Hacienda"
+  },
+  {
+    "categoria": "Gobierno Nacional",
+    "source": "nac",
+    "tipo": "Comunicado",
+    "titulo": "Gobierno Nacional anunció subsidio de $200.000 mensuales para estratos 1 y 2 desde mayo",
+    "extracto": "La medida alcanzará a 3.2 millones de familias en todo el país como respuesta a la inflación.",
+    "imagen": "https://imagenes.unsplash.com/photo-1555848962-6e79363ec58f?w=800&h=500&fit=crop",
+    "autor": "Redacción Nacional",
+    "fecha": "26 Abr 2026",
+    "texto": "<p>El presidente anunció el programa "Familias Protegidas" que entregará $200.000 mensuales a hogares de estratos 1 y 2 desde mayo de 2026.</p><p>El subsidio será entregado a través de los operadores que manejan Ingreso Solidario y Familias en Acción.</p>",
+    "fuente": "Presidencia de la República - DPS"
+  },
+  {
+    "categoria": "Economía",
+    "source": "eco",
+    "tipo": "Análisis",
+    "titulo": "Dólar cierra en $4.320 con alza del 1.2%: Banco de la República proyecta escenario para segundo trimestre",
+    "extracto": "La TRM se incrementó por factores externos y la decisión de mantener la tasa en 9.75%.",
+    "imagen": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=500&fit=crop",
+    "autor": "Equipo Económico NOTI+",
+    "fecha": "25 Abr 2026",
+    "texto": "<p>La TRM cerró en $4.320 impulsada por incertidumbre geopolítica, caída del petróleo y la decisión del emisor de mantener la tasa.</p><p>El gerente técnico señaló que el escenario base contempla una TRM promedio entre $4.280 y $4.380 para el segundo trimestre.</p>",
+    "fuente": "Banco de la República"
+  },
+  {
+    "categoria": "Alcaldías",
+    "source": "alc",
+    "tipo": "Boletín",
+    "titulo": "Alcaldía de Baranoa entregó 500 kits escolares con inversión de $80 millones",
+    "extracto": "Benefició a estudiantes de estratos 1 y 2 del municipio con dotaciones completas.",
+    "imagen": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=500&fit=crop",
+    "autor": "Redacción Local",
+    "fecha": "25 Abr 2026",
+    "texto": "<p>La Alcaldía realizó jornada de entrega en el coliseo municipal beneficiando a 500 estudiantes como parte del programa de apoyo al año lectivo 2026.</p>",
+    "fuente": "Alcaldía de Baranoa - Secretaría de Educación"
+  },
+  {
+    "categoria": "Eventos",
+    "source": "evt",
+    "tipo": "Convocatoria",
+    "titulo": "Foro de Economía Regional del Caribe reunirá a ministros y 300 empresarios en Barranquilla",
+    "extracto: "Se realizará el próximo viernes 2 de mayo con entrada gratuita previa inscripción.",
+    "imagen": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=500&fit=crop",
+    "autor": "Redacción NOTI+",
+    "fecha": "25 Abr 2026",
+    "texto": "<p>El Foro abordará competitividad regional, cadenas productivas, logística portuaria y oportunidades del nearshoring.</p>",
+    "fuente: "Cámara de Comercio de Barranquilla - MinCIT"
+  },
+  {
+    "categoria": "Judicial",
+    "source": "nac",
+    "tipo": "Comunicado",
+    "titulo": "Fiscalía desmanteló red de falsificación de documentos que operaba en cinco departamentos",
+    "extracto": "Fabricaban certificados del SISBÉN, resoluciones y actas vendidas a ciudadanos por $50.000-$500.000.",
+    "imagen": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=500&fit=crop",
+    "autor": "Redacción Judicial",
+    "fecha": "24 Abr 2026",
+    "texto": "<p>Se capturaron 6 personas en operación coordinada entre Fiscalía y Policía Nacional en Atlántico, Bolívar, Cesar, Magdalena y Sucre.</p>",
+    "fuente": "Fiscalía General de la Nación"
+  },
+  {
+    "categoria": "Gobernación",
+    "source": "gob",
+    "tipo": "Boletín",
+    "titulo": "Secretaría de Salud lanzó plan de vacunación que cubrirá 20 municipios del Atlántico",
+    "extracto": "Priorizará inmunización contra sarampión, influenza y neumococo en población vulnerable.",
+    "imagen": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop",
+    "autor": "Dra. María Torres",
+    "fecha": "24 Abr 2026",
+    "texto": "<p>La "Semana de Vacunación 2026" cubrirá 20 de los 23 municipios del departamento durante tres semanas.</p>",
+    "fuente": "Secretaría de Salud del Atlántico"
+  },
+  {
+    "categoria": "Economía",
+    "source": "eco",
+    "tipo": "Análisis",
+    "titulo": "Banco de la República mantiene tasa en 9.75% y señala postura cautelosa ante inflación",
+    "extracto: "Cuarta reunión consecutiva sin cambios tras tres reducciones previas durante 2025.",
+    "imagen": "https://imagenes.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&fit=código&fit=crop",
+    "autor": "Equipo Económico NOTI+",
+    "fecha": "24 Abr 2026",
+    "texto": "<p>La junta directiva decidió mantener la tasa por cinco votos a favor y dos en contra, evaluando cautela frente a la inflación.</p>",
+    "fuente": "Banco de la República"
+  },
+  {
+    "categoria": "Alcaldías",
+    "source": "alc",
+    "tipo": "Boletín",
+    "titulo": "Malambo inauguró Centro de Desarrollo Empresarial de $1.200 millones para 200 emprendedores",
+    "extracto: "Cuenta con salas de capacitación, coworking, laboratorio de prototipado y áreas de incubación.",
+    "imagen": "https://imagenes.unsplash.com/photo-1497366216548-37526070297c?w=800&h=500&fit=crop",
+    "autor": "Redacción Local",
+    "fecha": "23 Abr 2026",
+    "texto": "<p>Espacio de 1.200 m² para formación y acompañamiento de emprendedores de la subregión del Atlántico.</p>",
+    "fuente": "Alcaldía de Malambo"
+  },
+  {
+    "categoria": "Eventos",
+    "source": "evt",
+    "tipo": "Convocatoria",
+    "titulo": "Feria de Innovación Social presentará 80 proyectos con $50 millones en premios del 2 al 4 de mayo",
+    "extracto: "En el Parque Lineal de Barranquilla, entrada gratuita, con proyectos de tecnología y economía circular.",
+    "imagen": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=500&fit=crop",
+    "autor": "Redacción NOTI+",
+    "fecha": "23 Abr 2026",
+    "texto": "<p>Tercera edición con 80 jóvenes emprendedores de 15 municipios del departamento.</p>",
+    "fuente": "Gobernación del Atlántico"
+  }
+]
