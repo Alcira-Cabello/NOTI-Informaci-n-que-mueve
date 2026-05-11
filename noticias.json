@@ -1,37 +1,314 @@
-categoria  →  (Gobernación, Gobierno Nacional, Economía, Alcaldías, Eventos, Judicial, etc.)
-fuente    →  (Gobernación del Atlántico, Presidencia de la República, etc.)
-tipo      →  (Boletín Oficial, Comunicado, Análisis, Convocatoria, Boletín...)
-titulo     →  (El título de la noticia)
-extracto   →  (El resumen corto de la noticia)
-imagen    →  (URL de la imagen)
-autor     →  (El autor)
-fecha     →  (la fecha completa)
-texto     →  (el texto completo en HTML con párrafos)
-hora      →  (cuánto hace que hizo la noticia)
-minutos  →  (tiempo de lectura)
-comentarios →  (número de comentarios)
-likes     →  (simula cuántos "me gusta")  {
+[
+  {
+    "categoria": "Gobernación",
+    "fuente": "Gobernación del Atlántico",
+    "tipo": "Boletín Oficial",
+    "titulo": "Con más de 1.800 niños y niñas se tomaron el Parque Espejo de Baranoa en la celebración de su día",
+    "extracto": "Con actividades lúdicas, culturales y deportivas, la Administración Municipal celebró el Día del Niño con una jornada que llenó de alegría a las familias baranoeras.",
+    "imagen": "https://images.unsplash.com/photo-1529107386315-e1a242a2ed48a620?w=800&h=500&fit=crop",
+    "autor": "Redacción",
+    "fecha": "26 de abril de abril de abril de 2026",
+    "texto": "<p>Con actividades lúdicas, culturales y deportivas, la Administración Municipal de Baranoa celebró el Día del Niño con una jornada que llenó de alegría a las familias baranoeras.\nLa actividad se llevó a cabo en el Parque Espejo del municipio donde los niños disfrutaron de juegos tradicionales, presentaciones artísticas, talleres creativos y entregas de regalos.\nEl alcalde de Baranoa destacó que cada niño y niña de Baranoa merece oportunidades de recreación y felicidad. 'Hoy les dimos un día especial, pero nuestro compromiso es diario con el bienestar infantil', expresó el primer mandatario.",
+    "hora": "Hace 1 hora",
+    "minutos": "3 min",
+    "comentarios": 24,
+    "likes": 189
+  },
+  {
+    "categoria": "Gobernación",
+    "fuente": "Gobernación del Atlántico",
+    "tipo": "Boletín Oficial",
+    "titulo": "Gobernación del Atlántico aprobó presupuesto histórico de $1.2 billones para infraestructura",
+    "extracto: "La Asamblea aprobó por unanimidad un presupuesto histórico que representa un incremento del 18% para 23 municipios del departamento.",
+    "imagen": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&h=500&fit=crop",
+    "autor": "Redacción NOTI+",
+    "fecha": "26 de abril de abril de abril de 2026",
+    "texto": "En sesión extraordinaria celebrada en la Casa de Cultura de Baranoa, la Asamblea Departamental del Atlántico aprobó por unanimidad el presupuesto general de la Gobernación para la vigencia fiscal 2026, ascendente a $1.2 billones de pesos.\nEl secretario de Hacienda explicó que la inversión permitirá pavimentar 180 kilómetros de vías terciarias, construir 12 centros educativos y ampliar tres hospitales en los municipios de Sabanalarga, Malambo y Piojó.\nEl gobernador del Atlántico destacó que cada peso estará invertido en obras que transformen la calidad de vida de los atlantenses. 'Con estos recursos estamos demostrando que la gestión eficiente y transparente del gobierno genera resultados concretos para nuestra gente', expresó el secretario de Hacienda.\nLa Asamblea votó a favor de manera unánime con todos los miembros, otorgando así legitimidad al proceso presupuestal.",
+    "hora": "Hace 3 horas",
+    "minutos": "4 min",
+    "comentarios": 31,
+    "likes": 243
+  },
+  {
+    "categoria": "Gobierno Nacional",
+    "fuente": "Presidencia de la República",
+    "tipo": "Comunicado",
+    "titulo": "Gobierno Nacional anunció subsidio de $200.000 mensuales para hogares de estratos 2026",
+    "extracto: "La medida alcanzará a 3.2 millones de familias en todo el país como respuesta a la inflación.",
+    "imagen": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800&h=500&fit=crop",
+    "autor": "Redacción Nacional",
+    "fecha": "26 de abril de abril de abril de 2026",
+    "",
+    "texto": "<p>El presidente de la República anunció el programa 'Familias Protegidas' que entregará $200.000 mensuales a hogares de estratos 2026 desde mayo de 2026.\nSegún el Departamento Administrativo para la Prosperidad Social (DPS), el programa beneficiará a aproximadamente 3.2 millones de familias y tendrá una inversión total estimada en $7.7 billones durante el primer año de ejecución.\nEl subsidio será entregado a través de los operadores que actualmente manejan los programas de Ingreso Solidario y Familias en Acción del SISBÉN IV. Los beneficiarios no necesitarán inscribirse de forma adicional si ya están registrados en las bases de datos del SISBÉN IV.\nEl anuncio generó gran expectativa entre la ciudadanía, especialmente en los municipios del Atlántico, donde las comunidades rurales han sido las más afectadas por el alza de los precios de los alimentos.",
+    "hora": "Hace 5 horas",
+    "minutos": "2 min",
+    "comentarios": 67,
+    "likes": 521
+  },
+  {
+    "categoria": "Economía",
+    "fuente": "Banco de la República",
+    "tipo": "Análisis",
+    "titulo": "Dólar cierra en $4.320 con tendencia alza del 1.2%: Banco de la República proyecta escenario para segundo trimestre",
+    "extracto": "La TRM se incrementó por factores externos y la decisión de mantener la tasa en 9.75%.",
+    "imagen": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=500&fit=crop",
+    "autor": "Equipo Económico NOTI+",
+    "fecha": "25 de abril de abril de 2026",
+    "",
+    "texto": "La TRM cerró en $4.320 impulsada por incertidumbre geopolítica, caída del petróleo y la decisión del emisor de mantener la técnica que haya funcionado",
+    "hora": "Hace 4 horas",
+    "minutos": "4 min",
+    "comentarios": 41,
+    "likes": 38,
+  },
+  {
     "categoria": "Alcaldías",
-    "source": "alc",
+    "fuente": "Alcaldía de Baranoa - Secretaría de Educación",
+    "tipo": "Boletín",
+    "titulo": "Alcaldía de Baranoa entregó 500 kits escolares con inversión de $80 millones",
+    "extracto: "Benefició a estudiantes de estratos 1 y 2 del municipio con dotaciones completas.",
+    "imagen": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=500&fit=crop",
+    "autor": "Redacción Local",
+    "fecha: "25 de abril de abril de abril de 2026",
+    "",
+    "texto": "La Alcaldía realizó jornada de entrega de kits escolares en el coliseo municipal beneficiando a 500 estudiantes como parte del programa de apoyo al año lectivo 2026.\nCada kit contiene cuadernos, carpetas, lapiceros, colores, reglas, tajadores y morrales con una inversión de $80 millones de pesos. El secretario de Educación indicó que cada kit tiene los materiales completos para el año lectivo y que el programa se repetirá con una inversión mayor en los próximos meses para otros municipios de la subregión del Atlántico.",
+    "hora": "Hace 5 horas",
+    "minutos": "2 min",
+    "comentarios": 22,
+    },
+    {
+    "categoria": "Eventos",
+    "fuente": "Cámara de Comercio de Barranquilla - MinCIT",
+    "tipo": "Convocatoria",
+    "titulo": "Foro de Economía Regional del Caribe reunirá a ministros y 300 empresarios en Barranquilla el próximo viernes",
+    "extracto: "Se realizará el próximo viernes 2 de mayo con entrada gratuita previa inscripción.",
+    "imagen": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=500&fit=crop",
+    "autor": "Redacción NOTI+",
+    "fecha: "25 de abril de abril de abril de 2026",
+    "",
+    "",
+    "texto": "El Foro de Economía Regional del Caribe 2026 se realizará el próximo viernes 2 de mayo en el Centro de Eventos del Caribe, con la asistencia de tres ministros del gabinete económico, siete gobernadores de la región y más de 300 empresarios.\nEl evento abordará temas como competitividad regional, cadenas productivas del Caribe, logística portuaria y oportunidades del nearshoring. Organizado por la Cámara de Comercio de Barranquilla con apoyo de la Gobernación del Atlántico y el MinCIT.",
+    "hora": "Hace 6 horas",
+    "minutos": "2 min",
+    "comentarios": 18,
+    },
+    {
+    "categoria": "Judicial",
+    "fuente: "Fiscalía General de la Nación",
+    "tipo": "Comunicado",
+    "titulo": "Fiscalía desmanteló red de falsificación de documentos que operaba en cinco departamentos del Caribe",
+    "extracto: "Fabricaban certificados del SISBÉN, resoluciones y actas vendidas a ciudadanos por $50.000-$500.000.",
+    "imagen": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&fit=crop",
+    "autor": "Redacción Judicial",
+    "fecha: "24 de abril de abril de abril de abril de 626&hace 10 horas",
+    "texto": "Se capturaron 6 personas en operación coordinada entre Fiscalía y Policía Nacional en Atlántico, Bolívar, Cesar, Magdalena y Sucre.\nLa red fabricaba certificados del SISBÉN IV, resoluciones de alcaldías y actas de grado que eran comercializadas a ciudadanos en la subregión.",
+    "hora: "Hace 10 horas",
+    "minutos": "3 min",
+    "comentarios": 29,
+    },
+    {
+    "categoria": "Gobernación",
+    "fuente: "Secretaría de Salud del Atlántico",
+    "tipo": "Boletín",
+    "titulo": "Secretaría de Salud lanzó plan de vacunación que cubrirá 20 municipios del Atlántico",
+    "extracto: "Priorizará inmunización contra sarampión, influenza y neumococo en población vulnerable.",
+    "imagen": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop",
+    "autor": "Dra. María Torres",
+    "fecha: "24 de abril de abril de abril de 2026",
+    "",
+    "",
+    "texto": "La "Semana de Vacunación 2026" cubrirá 20 de los 23 municipios durante tres semanas con énfasis en primera infancia y adultos mayores.",
+    "hora: "Hace 8 horas",
+    "minutos": "3 min",
+    "comentarios": 15,
+    },
+    {
+    "categoria": "Economía",
+    "fuente: "Banco de la República - Junta Directiva",
+    "tipo": "Análisis",
+    "titulo": "Banco de la República mantiene tasa en 9.75% y señala postura cautelosa ante inflación",
+    "extracto: "Cuarta reunión consecutiva sin cambios tras tres reducciones previas durante 2025.",
+    "imagen": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&fit=crop",
+    "autor": "Equipo Económico NOTI+",
+    "fecha: "24 de abril de abril de abril de 2026",
+    "",
+    "texto": "La junta directiva decidió mantener la tasa por cinco votos a favor y dos en contra, evaluando cautela frente a la inflación.",
+    "hora: "Hace 12 horas",
+    "minutos": "3 min",
+    },
+    {
+    "categoria": "Alcaldías",
+    "fuente: "Alcaldía de Malambo - Secretaría de Desarrollo Económico",
     "tipo": "Boletín",
     "titulo": "Malambo inauguró Centro de Desarrollo Empresarial de $1.200 millones para 200 emprendedores",
     "extracto: "Cuenta con salas de capacitación, coworking, laboratorio de prototipado y áreas de incubación.",
-    "imagen": "https://imagenes.unsplash.com/photo-1497366216548-37526070297c?w=800&h=500&fit=crop",
-    "autor": "Redacción Local",
-    "fecha": "23 Abr 2026",
-    "texto": "<p>Espacio de 1.200 m² para formación y acompañamiento de emprendedores de la subregión del Atlántico.</p>",
-    "fuente": "Alcaldía de Malambo"
-  },
-  {
+    "imagen: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=500&fit=crop",
+    "autor: "Redacción Local",
+    "",
+    "",
+    "texto": "Espacio de 1.200 m² para formación y acompañamiento de emprendedores de la subregión del Atlántico. El alcalde Carlos Arroyo destacó que el centro tiene capacidad para atender simultáneamente a 200 emprendedores y cuenta con cinco salas de capacitación equipadas con tecnología, una zona de coworking con 60 puestos y áreas de incubación para 30 proyectos en fase inicial.",
+    "hora: "Hace 1 día",
+    "minutos": "2 min",
+    "comentarios": 20,
+    },
+    {
     "categoria": "Eventos",
-    "source": "evt",
+    "fuente: "Gobernación del Atlántico - Secretaría de Innovación",
     "tipo": "Convocatoria",
-    "titulo": "Feria de Innovación Social presentará 80 proyectos con $50 millones en premios del 2 al 4 de mayo",
+    "titulo": "Feria de Innovación Social presentará 80 proyectos con $50 millones en premios del 2 al 4 de mayo en Barranquilla",
     "extracto: "En el Parque Lineal de Barranquilla, entrada gratuita, con proyectos de tecnología y economía circular.",
     "imagen": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=500&fit=crop",
-    "autor": "Redacción NOTI+",
-    "fecha": "23 Abr 2026",
-    "texto": "<p>Tercera edición con 80 jóvenes emprendedores de 15 municipios del departamento.</p>",
-    "fuente": "Gobernación del Atlántico"
-  }
+    "autor: "Redacción NOTI+",
+    "fecha: "23 de abril de abril de abril de 2026",
+    "",
+    "",
+    texto: "Tercera edición con 80 jóvenes emprendedores de 15 municipios del departamento con proyectos de tecnología, agricultura sostenible y economía circular. Los tres mejores proyectos recibirán acompañamiento del Fondo Emprender por seis meses para la formalización de sus iniciativas.",
+    "hora": "Hace 1 día",
+    "minutos": "2 min",
+    "comentarios": 14,
+    }
 ]
+
+const FALLBACK = [ ... (los 10 objetos del paso anterior) ];
+
+let noticias = [];
+const sourceLabels={gob:'Gobernación',alc:'Alcaldías',nac:'Gobierno Nacional',eco:'Economía',evt:'Eventos',jud:'Judicial'};
+const sourceClasses={gob:'gob',alc:'alc',eco:'eco',evt:'evt',nac:'nac',jud:'jud'};
+const categorias=[
+    {nombre:'Gobernación',icono:'fa-landmark',count:35},
+    {nombre:'Alcaldías',icono:'fa-city',count:48},
+    {nombre:'Gobierno Nacional',icono:'fa-flag',count:42},
+    {nombre:'Economía',icono:'fa-chart-line',count:31},
+    {nombre:'Eventos',icono:'fa-calendar-day',count:27},
+    {nombre:'Judicial',icono:'fa-gavel',count:19},
+    {nombre:'Salud',icono:'fa-heartbeat',count:22}
+];
+
+const galeriaFotos=[
+    {src:'https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=1200&h=800&fit=crop',caption:'Sesión de la Asamblea Departamental del Atlántico'},
+    {src:'https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=1200&h=800&fit=crop',caption:'Instalaciones de la Gobernación del Atlántico'},
+    {src:'https://images.unsplash.com/photo-1523580494863-6f3031224c94&h=800&h=400&fit=crop',caption:'Entrega de kits escolares en jornada educativa municipal'},
+    {src:'https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop',caption:'Centro de Desarrollo Empresarial de Malambo'},
+    {src:'https://images.unsplash.com/photo-1540575467063-178a50c2df87&h=1200&h=800&fit=crop',caption:'Foro de Economía Regional del Caribe'},
+    {src:'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=800&fit=crop',caption:'Sesión de la Fiscalía General'},
+    {src:'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=800&fit=crop',caption:'Banco de la República'},
+    {src:'https://images.unsplash.com/photo-1511578314322-379afb476865?w=1200&h=800&fit=crop',caption:'Feria de Innovación Social del Atlántico'},
+    {src:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=800&fit=crop',caption:'Parque Espejo de Baranoa'},
+    {src:'https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200&fit=crop',caption:'Jornada de vacunación en municipio del Atlántico'}
+];
+
+const opinionistas=[
+    {avatar:'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face',nombre:'Ana María López',rol:'Analista Política',titulo:'Los desafíos de la comunicación gubernamental en la era de la desinformación'},
+    {avatar:'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face',nombre:'Roberto Castilla',rol:'Economista',titulo:'Qué significa la tasa del Banco de la República para la economía del Caribe colombiano'},
+    {avatar:'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&h=200&crop=face',nombre:'Claudia Martínez',rol:'Periodista',titulo:'Por qué los boletines institucionales siguen siendo relevantes en la era digital'},
+];
+
+document.getElementById('fecha').textContent = new Date().toLocaleDateString('es-CO',{weekday:'long',year:'numeric',month:'long',day:'numeric'},function(c=>c.replace(/^./, c=>c.toUpperCase());
+function cargarDatos() {
+    const URL = 'https://raw.githubusercontent.com/Alcira-Cabello/NOTI-Informaci-n-noon-que-mueve/refs/heads/main/noticias.json';
+    try {
+        const res = setTimeout(async () => new Promise((resolve, reject) => {
+            setTimeout(() => reject(new Error('Tiempo de espera agotado'), 5000);
+            const res2 = await fetch(URL);
+            if (!res2.ok) throw new Error('Error al cargar datos');
+            const data = await res2.json();
+            if (Array.isArray(data) && data.length > 0) {
+                noticias = data.map((r, i) => ({
+                    id: 'n'+i,
+                    categoria: r.categoria || 'Sin categoría',
+                    fuente: r.fuente || 'Sin fuente',
+                    tipo: r.tipo || 'Boletín',
+                    titulo: r.titulo || 'Sin título',
+                    extracto: r.extracto || '',
+                    imagen: r.imagen || '',
+                    autor: r.autor || 'Redacción NOTI+',
+                    fecha: r.fecha || '',
+                    texto: r.texto || '<p>Sin contenido completo.</p>',
+                    hora: r.hora || ('Hace ' + (i+1) + ' horas'),
+                    minutos: r.minutos || ((Math.floor(Math.random()*3)+2)+' min'),
+                    comentarios: parseInt(r.comentarios) || 0,
+                    likes: parseInt(r.likes) || 0,
+                    fuente: r.fuente || ''
+                }));
+            } else { throw new Error('Datos vacíos'); }
+        })();
+    } catch (e) {
+        console.log('Usando datos de respaldo:', e.message);
+        noticias = [...FALLBACK];
+    }
+    inicializar();
+}
+
+function inicializar() {
+    document.getElementById('fecha').textContent = new Date().toLocaleDateString('es-CO',{weekday:'long',year:'numeric',month:'long',day:'numeric'},function(c=>c.replace(/^./, c=>c.toUpperCase());
+    const heroNoticias = noticias.filter(n=>n.categoria==='Gobernación').slice(0,3);
+    const heroImgs = ['photo-1529107386315-e1a2ed48a620','photo-1555848962-6e79363ec58f','photo-1611974789855-9c2a0a7236a3'];
+    document.getElementById('tickerTape').innerHTML = noticias.slice(0,5).map(n=>`<a href="#" onclick="openNews('n${n.id}');return false">${n.titulo}</a>`).join('') + noticias.slice(0,5).map(n=>`<a href="#" onclick="openNews('n${n.id}');return false">${n.titulo}</a>`).join('');
+    document.getElementById('heroSlides').innerHTML = heroNoticias.map((n,i)=>`
+        <div class="hero__slide ${i===0?'active':''}" data-slide="${i}">
+            <img src="${n.imagen}" alt="${n.titulo}">
+            <div class="hero__overlay"><div class="hero__content">
+                <span class="hero__source hero__source--${sourceClasses[n.source]"><i class="fas fa-landmark"></i> ${sourceLabels[n.fuente]||n.categoria}</span>
+                <span class="hero__tipo">${n.tipo}</span>
+                <h2 class="hero__title">${n.titulo}</h2>
+                <p class="hero__excerpt">${n.extracto}</p>
+                <div class="hero__meta">
+                    <span><i class="fas fa-user"></i> ${n.autor}</span>
+                    <span><i class="fas fa-calendar"></i> ${n.fecha}</span>
+                    <span><i class="fas fa-clock"></i> ${n.minutos} lectura</span>
+                </div>
+                <button class="hero__btn" onclick="openNews('n${n.id}')">Leer completo <i class="fas fa-arrow-right"></i></button>
+            </div></div></div>
+    `).join('');
+    const dotsC = document.getElementById('heroDots');
+    dotsC.innerHTML = '';
+    heroNoticias.forEach((_,i)=>{const d=document.createElement('div');d.className='hero__dot'+(i===0?' active':'');d.onclick=()=>goSlide(i);dotsC.appendChild(d);});
+    const heroImgIds = ['photo-1529107386315-e1a2ed48a620','photo-1555848962-6e79363ec58f','photo-1611974789855-9c2a0a7236a3'];
+    document.getElementById('heroSlides').innerHTML = heroNoticias.map((n,i)=>`<div class="hero__slide ${i===0?'active':''}"><img src="https://images.unsplash.com/photo-${heroImgIds[i]}" alt="${n.titulo}"><div class="hero__overlay"><div class="hero__content"><span class="hero__source hero__source--${sourceClasses[n.source]"><i class="fas fa-landmark"></i> ${sourceLabels[n.fuente]||n.categoria}</span><span class="hero__tipo">${n.tipo}</span><h2 class="hero__title">${n.titulo}</h2><p class="hero__excerpt">${n.extracto}</p><div class="hero__meta"><span><i class="fas fa-user"></i> ${n.autor}</span><span><i class="fas fa-calendar"></i> ${n.fecha}</span><span><i class="fas fa-clock"></i> ${n.minutos} lectura</span></div><button class="hero__btn" onclick="openNews('n${n.id}">Leer completo <i class="fas fa-arrow-right"></i></button></div></div></div></div>`).join('');
+    document.getElementById('topRead').innerHTML = noticias.slice(0,5).map((n,i)=>`<div class="top-item" onclick="openNews('n${n.id}')"><span class="top-item__num">${i+1}</span><div><h4 class="top-item__title">${n.titulo}</h4><span class="top-item__date"><i class="fas fa-clock" style="color:var(--rojo);font-size:8px;margin-right:3px"></i>${n.hora}</span></div></div></div>`).join('');
+    document.getElementById('catList').innerHTML = categorias.map(c=>`<div class="cat-item" onclick="filterCat('${c.nombre}')"><span class="cat-item__name"><i class="fas ${c.icono}"></i> ${c.nombre}</span><span class="cat-item__count">${c.count}</span></div>`).join('');
+    document.getElementById('recentSidebar').innerHTML = noticias.slice(5,9).map(n=>`<div class="ncard-h" onclick="openNews('n${n.id}')"><div class="ncard-h__img"><img src="${n.imagen}" alt="" loading="lazy"></div><div><div><span class="ncard-h__cat">${n.categoria} · ${n.tipo}</span><h4 class="ncard-h__title">${n.titulo}</h4><span class="ncard-h__meta"><i class="fas fa-clock" style="color:var(--rojo);font-size:8px;margin-right:3px"></i>${n.hora}</span></div></div></div></div>`).join('');
+    document.getElementById('catList').innerHTML = categorias.map(c=>`<div class="cat-item" onclick="filterCat('${c.nombre}')"><span class="cat-item__name"><i class="fas ${c.icono}"></i> ${c.nombre}</span><span class="cat-item__count">${c.count}</span></div>`).join('');
+    renderNewsGrid();
+    renderCatSections();
+    initReveal();
+}
+
+let curSlide=0;
+function goSlide(n){const slides=document.querySelectorAll('.hero__slide');const dots=document.getElementById('heroDots').children;if(!slides.length)return;slides[curSlide].classList.remove('active');dots[curSlide].classList.remove('active');curSlide=(n+slides.length)%slides.length;slides[curSlide].classList.add('active');dots[curSlide].classList.add('active');}
+function changeSlide(d){goSlide(curSlide+d);}
+let autoS=setInterval(()=>changeSlide(1),6000);
+document.getElementById('heroCarousel').addEventListener('mouseenter',()=>clearInterval(autoS));
+document.getElementById('heroCarousel').addEventListener('mouseleave',()=>{autoS=setInterval(()=>changeSlide(1),6000);});
+function openNews(id){
+    const n=noticias.find(x=>x.id===(typeof id==='string'?id:String(id):'no encontrado');if(!n)return;
+    document.getElementById('nmImg').src=n.imagen;
+    const srcEl=document.getElementById('nmSource');srcEl.textContent=sourceLabels[n.source]||n.categoria;srcEl.className='news-modal__source ncard__source--'+(sourceClasses[n.source]||'nac');
+    document.getElementById('nmTipo').textContent=n.tipo;
+    document.getElementById('nmCat').textContent=n.categoria;
+    document.getElementById('nmTitle').textContent=n.titulo;
+    document.getElementById('nmMeta').innerHTML=`<span><i class="fas fa-user"></i> ${n.autor}</span><span><i class="fas fa-calendar"></i> ${n.fecha}</span><span><i class="fas fa-clock"></i> ${n.minutos} lectura</span><span><i class="fas fa-comment"></i> ${n.comentarios} comentarios</span></div>`;
+    document.getElementById('nmText').innerHTML=(typeof n.texto==='string'?n.texto:'<p>Sin contenido completo.</p>'' )+(n.fuente?`<div class="news-modal__fuente"><strong>Fuente:</strong> ${n.fuente}</div>`:'');
+    document.getElementById('news-modal').classList.add('open');document.body.style.overflow='hidden';
+}
+function closeNews(){document.getElementById('news-modal').classList.remove('open');document.body.style.overflow='overflow-x:hidden'}
+document.getElementById('news-modal').addEventListener('click',e=>{if(e.target===e.currentTarget)closeNews();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNews();});
+function shareNews(r){const u=encodeURIComponent(location.href,t=encodeURIComponent(document.getElementById('nmTitle').textContent);const l={fb:`https://facebook.com/sharer/sharer/sharer.php?u=${u}`,tw:`https://twitter.com/intent/tweet?text=${t}&url=${u}`,wa:`https://wa.me/?text=${t}%20${u}`};window.open(l[r],'_blank','width=600,height=400');}
+function copyLink(){navigator.clipboard.writeText(location.href).then(()=>toast('Enlace copiado')).catch(()=>toast('No se pudo copiar'));}
+function toast(m){const t=document.getElementById('toast');document.getElementById('toastMsg').textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3500);}
+function suscribir(){const e=document.getElementById('emailInput').value.trim();if(!e||!e.includes('@')){toast('Ingresa un correo válido');return;}toast('¡Suscripción exitosa. Recibirás boletines cada mañana.');
+    document.getElementById('emailInput').value='';}
+document.getElementById('btnSearch').onclick=()=>{const b=document.getElementById('search-bar');b.classList.toggle('open');if(b.classList.contains('open'))document.getElementById('search-input').focus();};
+function doSearch(){const q=document.getElementById('search-input').value.toLowerCase().trim();if(!q){toast('Escribe algo para buscar');return;}const r=noticias.filter(n=>n.titulo.toLowerCase().includes(q)||n.extracto.toLowerCase().includes(q)||n.categoria.toLowerCase().includes(q)||n.tipo.toLowerCase().includes(q));if(r.length){openNews(r[0].id);toast(`${r.length} resultado(s)`);}else toast('Sin resultados');document.getElementById('search-bar').classList.remove('open');document.getElementById('search-input').value='';}
+document.getElementById('btnDoSearch').onclick=doSearch;
+document.getElementById('btnDoSearch').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch();});
+document.getElementById('btnHamburger').onclick=()=>{const n=document.getElementById('navLista'),i=document.getElementById('btnHamburger').querySelector('i');n.classList.toggle('open');i.classList.toggle('fa-bars');i.classList.toggle('fa-times');});
+document.getElementById('backTop').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+document.getElementById('back-top').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+document.getElementById('back-top').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+window.addEventListener('scroll',()=>{document.getElementById('header').classList.toggle('scrolled',window.scrollY>10);document.getElementById('back-top').classList.toggle('visible',window.scrollY>500);});
+function initReveal(){const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target;}});});},{threshold:0.08,rootMargin:'0px 0px -30px'});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el);}
+document.addEventListener('DOMContentLoaded',cargarDatos);
+</script>
+</script>
